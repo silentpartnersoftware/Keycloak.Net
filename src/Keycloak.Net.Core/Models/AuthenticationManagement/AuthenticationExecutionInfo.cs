@@ -20,6 +20,8 @@ public class AuthenticationExecutionInfo
 	public int? Index { get; set; }
 	[JsonPropertyName("level")]
 	public int? Level { get; set; }
+	[JsonPropertyName("priority")]
+	public int? Priority { get; set; }
 	[JsonPropertyName("providerId")]
 	public string ProviderId { get; set; }
 	[JsonPropertyName("requirement")]

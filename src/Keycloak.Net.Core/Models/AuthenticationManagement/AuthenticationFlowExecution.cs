@@ -12,6 +12,8 @@ public class AuthenticationFlowExecution
 	public IEnumerable<string> RequirementChoices { get; set; }
 	[JsonPropertyName("configurable")]
 	public bool? Configurable { get; set; }
+	[JsonPropertyName("priority")]
+	public int? Priority { get; set; }
 	[JsonPropertyName("providerId")]
 	public string ProviderId { get; set; }
 	[JsonPropertyName("level")]
